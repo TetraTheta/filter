@@ -1,7 +1,7 @@
 ! Title: TetraTheta의 방해요소 필터
 ! Description: 성가신 것들을 제거합니다
-! Version: 1.0.3
-! Expires: 1 day
+! Version: 1.1.0
+! Expires: 1 hour
 ! URL: https://raw.githack.com/TetraTheta/filter/main/annoyance.txt
 
 ! ### Network Filter ###
@@ -11,34 +11,26 @@
 
 ! ### Cosmetic Filter ###
 
-! 노벨피아 모바일 내비게이션
-novelpia.com##div.bt-nv-menu.event
-novelpia.com##div.bt-nv-menu:nth-of-type(2)
-
-! 노벨피아 AI 채팅 광고
-novelpia.com###slide-layer > a:first-child > div.media-wrap > img.char-img:first-child
-novelpia.com###slide-layer > div.media-wrap > img.char-img:first-child
-novelpia.com##.s_inv.btn-chat-recommend
-
-! 노벨피아 Plus 광고
-novelpia.com###novel_drawing_page .bottom_banner_wrapper
-
-! 노벨피아 일반
-novelpia.com###slide-banner-box
-novelpia.com###slide-banner-box-mobile
-novelpia.com##.mybook-sub-nav.s_inv
-novelpia.com##.s-logo
-novelpia.com##a.header-gift .red-dot
-
-! 노벨피아 내 서재
-novelpia.com##div.mybook-tab-container > :nth-child(2)
-novelpia.com##div.mybook-tab-container > :nth-child(3)
-novelpia.com##div.mybook-tab-container-m > :nth-child(2)
-novelpia.com##div.mybook-tab-container-m > :nth-child(3)
-
-! 노벨피아 선택 요소
-novelpia.com##a[href$="/comic_main"]
-novelpia.com##a[href$="/contest_list"]
-
 ! 네이버
 naver.com###whale-banner
+
+! 노벨피아
+novelpia.com###slide-banner-box
+novelpia.com###slide-banner-box-mobile
+novelpia.com###slide-layer > a:first-child > div.media-wrap > img.char-img:first-child
+novelpia.com###slide-layer > div.media-wrap > img.char-img:first-child
+novelpia.com##.mybook-sub-nav.s_inv
+novelpia.com##.s-logo
+novelpia.com##.s_inv.btn-chat-recommend
+novelpia.com##a.header-gift .red-dot
+novelpia.com##a[href$="/comic_main"]
+novelpia.com##a[href$="/event/plus_free"]
+novelpia.com##a[href$="/plus"]
+novelpia.com##a[href$="/plus_shop"]
+novelpia.com##a[href^="https://chatple.novelpia.com/"]
+
+! 노벨피아 뷰어
+novelpia.com###novel_drawing_page .bottom_banner_wrapper
+
+! Endfield Tools
+endfieldtools.dev###nitro-ad-screen
