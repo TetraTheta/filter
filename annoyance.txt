@@ -1,6 +1,6 @@
 ! Title: TetraTheta의 방해요소 필터
 ! Description: 성가신 것들을 제거합니다
-! Version: 1.1.1
+! Version: 1.1.2
 ! Expires: 1 hour
 ! URL: https://raw.githack.com/TetraTheta/filter/main/annoyance.txt
 
@@ -28,6 +28,9 @@ novelpia.com##a[href$="/event/plus_free"]
 novelpia.com##a[href$="/plus"]
 novelpia.com##a[href$="/plus_shop"]
 novelpia.com##a[href^="https://chatple.novelpia.com/"]
+novelpia.com##div.bt-nv-menu.event
+novelpia.com##div.bt-nv-menu:has(> div:has-text(/^(채팅|소장함)$/))
+novelpia.com##div.mybook-tab-items-m:has(> div:has-text(/^(구독 알림|소장함)$/))
 novelpia.com##div.mybook-tab-items:has(> div:has-text(/^(구독 알림|소장함)$/))
 
 ! 노벨피아 뷰어
