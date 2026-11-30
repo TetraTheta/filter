@@ -3,6 +3,7 @@
 ! Version: 1.2.0
 ! Expires: 1 hour
 ! URL: https://raw.githack.com/TetraTheta/filter/main/annoyance.txt
+! URL: https://raw.githubusercontent.com/TetraTheta/filter/refs/heads/main/annoyance.txt
 
 ! ### Network Filter ###
 
